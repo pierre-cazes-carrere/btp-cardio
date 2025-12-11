@@ -1,0 +1,1 @@
+{"schemaVersion":2,"mediaType":"application/vnd.oci.image.index.v1+json","manifests":[{"mediaType":"application/vnd.oci.image.manifest.v1+json","digest":"sha256:9201e785eb9cc8a5f90e5b97bcf5c965caa8e10ae463c2e5bbf8e63f4411fa5a","size":1455,"annotations":{"io.containerd.image.name":"docker.io/library/btp-cardio:1.5","org.opencontainers.image.ref.name":"1.5"}}]}
