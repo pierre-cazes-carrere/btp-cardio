@@ -1,0 +1,26 @@
+Groupe 00
+
+Job 00
+
+- pwd
+- cd .
+- cd ..
+
+Job 01
+
+- ls
+- ls -a
+- 
+
+
+Une fois votre repo instancié, créez un fichier `.gitignore` pour évi
+     │ ter de commit les fichiers Markdown (fichiers `.md`). Ce `.gitignore`
+     │  doit figurer dans votre premier commit. Ce commit doit s'appeler "Ad
+     │ d .gitignore".
+  19 │
+  20 │ Vérifiez enfin avec `tig` que c'est bien le cas (`tig` n'est pas inst
+     │ allé, vous devrez l'installer avec `apk ...`).
+  21 │
+  22 │ Pour l'édition de texte en ligne de commandes, nous recommandons l'éd
+     │ iteur `helix` (que vous pouvez aussi installer via `apk`). Mais n'imp
+     │ orte quel éditeur fera l'affaire !
